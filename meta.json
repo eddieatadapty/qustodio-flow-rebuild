@@ -1,0 +1,19 @@
+{
+  "flows": [
+    {"channel": "Meta", "headline": "See their activity, without invading their space", "paywall_opens_on": "Complete, under Emma’s day: “See every app Emma uses”", "note": "from the French video “Je ne savais pas vraiment ce que faisait mon enfant avec son téléphone.”; asks “What would you like to understand first?” and shows an example of Emma’s day before any form"},
+    {"channel": "Meta", "headline": "Smart limits that actually work", "paywall_opens_on": "Basic, after the 1 h 30 school-day limit is set: “Keep Emma’s 1 h 30 limit”", "note": "from the Spanish video “Lo único que de verdad funciona.”; asks “What have you tried so far?”; the 3 free days as Today, Day 2, Day 3"},
+    {"channel": "Apple Ads", "term": "screen time control", "headline": "Screen time control for every device at home", "paywall_opens_on": "Complete, after Family pause: “Choose the right plan for your family”", "note": "asks “How many devices do your kids use?”; proof first: 9 million families, ★ 4.2 from 9.8K ratings and one review above Basic and Complete"}
+  ],
+  "prices": {"yearly": "$119.99", "yearly_basic": "$69.99", "monthly": "none", "trial": "3 days", "source": "US App Store listing, In-App Purchases (“Qustodio Premium Complete ADV”, “Qustodio Premium Basic ADV”); 3-day trial from the sign-up screen and dashboard banner in the recording"},
+  "today": {"text": "every install opens on “Digital parenting made easy”, fills in name, email and password, and lands on a dashboard with a 3-day trial; the plans open only from “Upgrade now!”", "source": "audit_frames"},
+  "asks": ["What would you like to understand first?", "What have you tried so far?", "How many devices do your kids use?"],
+  "paywall": {"headline": "See every app Emma uses", "uses_answers": true},
+  "rebuild": "each ad and search opens its own first launch: one question about the child, a first rule before the account form, a paywall named after the answer, and the account form after the plan",
+  "ideas": [
+    {"n": 1, "title": "A first rule before the account form", "screen": "First win", "outcome": "CR +10–20%"},
+    {"n": 2, "title": "One question about the child, used on the paywall", "screen": "One question", "outcome": "CR +10–15%"},
+    {"n": 3, "title": "Show the plans while the 3 free days run", "screen": "Paywall", "outcome": "CR +10–15%"},
+    {"n": 4, "title": "Both plans on one screen, in one currency", "screen": "Paywall", "outcome": "CR +5–15% · ARPU +3–8%"},
+    {"n": 5, "title": "Put your 4.2 and 9 million families by the button", "screen": "Paywall", "outcome": "CR +10–15%"}
+  ]
+}
